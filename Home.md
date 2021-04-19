@@ -72,6 +72,7 @@ The main idea is to develop a liquid level indicator, a simple mechanism to meas
 ***
 
 ## Discussion: 
+![Screenshot_7](https://user-images.githubusercontent.com/42348385/115172829-554cd700-a0c6-11eb-97b2-e963fa8659d4.png)
 
 Since the gravitational field and density of liquid are constants, we are able to calculate the liquid depth within a container, given that we know the density of a liquid and the gravitational field. Assuming, we’ll be working on water, Water depth can be calculated using the following formula
 
