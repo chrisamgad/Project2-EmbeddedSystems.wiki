@@ -4,9 +4,9 @@
 
 
 
-> Embedded Systems
-> CSCE 4301 Section 2
-> Project II Proposal - Liquid level Monitoring System
++ Embedded Systems
++ CSCE 4301 Section 2
++ Project II Proposal - Liquid level Monitoring System
 `Spring 21`
 
 
@@ -75,4 +75,3 @@ Since the gravitational field and density of liquid are constants, we are able t
 
 Water Depth = (Pressure at some point inside the water - Pressure up at tip of water)/(Density of Water * Gravitational field)  
 ![WhatsApp Image 2021-04-19 at 3 18 47 AM](https://user-images.githubusercontent.com/68485300/115169360-13b82e00-a0be-11eb-9ab1-f2e01174a4dd.jpeg)
-
