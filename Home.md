@@ -1,16 +1,19 @@
-# Project2-EmbeddedSystems
+# Project2- Liquid level Monitoring System
 
 
 
 
 
-+ Embedded Systems
-+ CSCE 4301 Section 2
-+ Project II Proposal - Liquid level Monitoring System
+Embedded Systems
+<br/>
+CSCE 4301 Section 2
+<br/>
+Project II Proposal
+<br/>
 `Spring 21`
 
 
-### Submitted by:
+### Submitted by Group #4:
 * Chris Amgad- 900170819
 * Hassan El Rashidy- 900163312
 * Mariam Farghaly-900170254
