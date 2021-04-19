@@ -28,11 +28,11 @@ The main idea is to develop a liquid level indicator, a simple mechanism to meas
 
 ## Uses:
 * Check if there is a leakage from a toxic substance.
-* Maximum Threshold height for liquids are set so that liquids won’t overflow tanks and containers in chemical plants.
-* Cooling towers use water level indicators to monitor water levels in a tank and make corrective actions based on the level of water. 
+* Maximum Threshold height for liquids is set so that liquids won’t overflow tanks and containers in chemical plants.
+* Cooling towers use water level indicators to monitor water levels in a tank and take corrective actions based on the level of water. 
 ***
 ## Advantages:
-* Without liquid level indicators in a liquid tank, you would have to manually check whether enough liquid is in the tank, and should your tank ever go below some depth threshold, it could mean your final results may be incorrect, and even sometimes cause disasters. Liquid level indicators allow you to remotely monitor liquid levels and make corrective actions automatically so you can focus on more important issues.
+* Without liquid level indicators in a liquid tank, you would have to manually check whether enough liquid is in the tank, and should your tank ever go below some depth threshold, it could mean your final results may be incorrect, and even sometimes cause disasters. Liquid level indicators allow you to remotely monitor liquid levels and take corrective actions automatically so you can focus on more important issues.
 * Accurate
 * Power Saver
 * Money Saver
@@ -46,7 +46,7 @@ The main idea is to develop a liquid level indicator, a simple mechanism to meas
 * Keil uVision: Our main code will be running on this application that runs on the microcontroller
 * Stm32CubeMX: will be using it for the microcontroller configurations 
 * TeraTerm: will be used for debugging purposes for making sure that the data is being sent correctly from the microcontroller
-* Arduino IDE: will be used to connect the ESP32 with the webserver where data coming from the microcontroller is displayed
+* Arduino IDE: will be used to connect the ESP32 with the web server where data coming from the microcontroller is displayed
 * Web browser: will be used to display the final results on esp32 Web Server
 
 ***
@@ -75,7 +75,7 @@ The main idea is to develop a liquid level indicator, a simple mechanism to meas
 Pressure in liquid =  Density of liquid x depth of liquid x gravitational field.
 
 
-Since the gravitational field and density of liquid are constants, we are able to calculate the liquid depth within a container, given that we know the density of a liquid and the gravitational field. Assuming, we’ll be working on water, Water depth can be calculated using the the following formula
+Since the gravitational field and density of liquid are constants, we are able to calculate the liquid depth within a container, given that we know the density of a liquid and the gravitational field. Assuming, we’ll be working on water, Water depth can be calculated using the following formula
 
 
 
