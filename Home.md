@@ -71,7 +71,7 @@ The main idea is to develop a liquid level indicator, a simple mechanism to meas
 
 ***
 
-## Discussion: 
+## Initial Design: 
 ![Screenshot_7](https://user-images.githubusercontent.com/42348385/115172829-554cd700-a0c6-11eb-97b2-e963fa8659d4.png)
 
 
